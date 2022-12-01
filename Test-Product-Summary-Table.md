@@ -1,0 +1,10 @@
+### Product Summary Table
+
+Category | Product | Highlights | Spatial Coverage | Spatial Resolution | Temporal Resolution | Data Access
+------------ | ------------- | ------------ | ------------ | ------------ | ------------ | ------------
+ Hydrologic Prediction | National Surface and River Prediction System (NSRPS) | Network of  independent modelling systems. Precipitation, evaporation, surface runoff, lateral subsurface flow and drainage. Includes: DHPS, EHPS, SHOP. (see flow chart) | Varies with system | Varies with system | Varies with system | Varies with system
+ Hydrologic Prediction | <a href="./../products/DHPS/DHPS-3.1.0"> Deterministic Hydrologic Prediction System (DHPS) | 1D streamflow, lake levels | 6 major Canadian river basins and large water bodies, expanding in 2023 (see map) | 1km | Frequency: 00 and 12Z, 6 day forecast, Hourly Output | Experimental, secured access. Coming to MSC Open Data, Spring 2023
+ Hydrologic Prediction | Ensemble Hydrological Prediction System (EHPS) | 1D Rivers, 20 members | Great Lakes, St Lawrence, Nelson and Churchill, expanding in 2023 (see map) | 1km | Frequency (??), 16/32 day | Experimental, secured access. Coming to MSC Open Data, Spring 2023
+ Hydrologic Prediction | Simulation Hydrodynamique OPérationnelle (SHOP) | Water level and velocity. (many other variables??) One member |St. Lawrence | (??) | Frequency 6h, 48h forecast, 6h analysis | (??)
+ | <a href="./../products/DHPS/DHPS-3.1.0"> High Resolution Deterministic Prediction System (HRDLPS) | Surface, near surface, input fields for hydro systems. Forecasts of soil moisture, snow, temp, humidity, wind  | Canada | 2.5km | Frequency: 00 and 12Z, Medium Range, 3-6 day (??)  | (??)
+ Hydrologic Prediction | Water Cycle Prediction System (WCPS) | Atmosphere-ocean-ice, river flows | Great Lakes, St Lawrence, Gulf of St. Lawrence | 10km (atmosphere, land, soil). 1km (marine ice, rivers) | (??) | MSC Open Data (GeoMet and Datamart)
